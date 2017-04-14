@@ -1,5 +1,3 @@
-"# dupe2links README" 
-
 ## dupe2links ##
 
 Поиск дубликатов и превращение их в NTFS-links 
